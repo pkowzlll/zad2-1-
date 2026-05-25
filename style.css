@@ -1,0 +1,151 @@
+:root {
+  --orange: #fc7614;
+  --white: #ffffff;
+  --light-grey: #959eac;
+  --medium-grey: #7c8798;
+  --dark-blue: #252d37;
+  --very-dark-blue: #121417;
+  --bg-gradient: radial-gradient(circle at top, #232c3a, #171e28);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Overpass', sans-serif;
+  background-color: var(--very-dark-blue);
+  color: var(--white);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.card {
+  background: var(--bg-gradient);
+  background-color: var(--dark-blue);
+  padding: 32px;
+  border-radius: 20px;
+  max-width: 412px;
+  width: 100%;
+}
+
+.state {
+  display: flex;
+  flex-direction: column;
+}
+
+.text-center {
+  align-items: center;
+  text-align: center;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.star-icon {
+  background-color: rgba(255, 255, 255, 0.05);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--light-grey);
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.rating-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.btn-rating {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--medium-grey);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-rating:hover {
+  background-color: var(--light-grey);
+  color: var(--white);
+}
+
+.btn-rating.selected {
+  background-color: var(--orange);
+  color: var(--white);
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: var(--orange);
+  color: var(--white);
+  border: none;
+  padding: 12px;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: var(--white);
+  color: var(--orange);
+}
+
+.thank-you-img {
+  margin-bottom: 24px;
+  margin-top: 10px;
+}
+
+.result-badge {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--orange);
+  font-size: 14px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 375px) {
+  .card {
+    padding: 24px;
+  }
+  
+  h2 {
+    font-size: 24px;
+  }
+  
+  .btn-rating {
+    width: 42px;
+    height: 42px;
+  }
+}
